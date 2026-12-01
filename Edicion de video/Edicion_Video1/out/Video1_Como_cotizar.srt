@@ -1,0 +1,300 @@
+1
+00:00:03,000 --> 00:00:05,560
+¿Y si cotizar fuera así de fácil?
+
+2
+00:00:05,720 --> 00:00:10,940
+Hoy tienes un proceso completo, de punta a
+punta, dentro de HubSpot.
+
+3
+00:00:10,980 --> 00:00:14,920
+Se llama Quoteflow: una pestaña nueva
+dentro de cada negocio,
+
+4
+00:00:15,040 --> 00:00:16,200
+hecha para Inducom.
+
+5
+00:00:16,700 --> 00:00:19,120
+Ahí buscas productos, ves el stock,
+
+6
+00:00:19,400 --> 00:00:22,080
+aplicas descuentos y publicas tu
+cotización.
+
+7
+00:00:22,440 --> 00:00:24,080
+Todo en un solo lugar.
+
+8
+00:00:24,880 --> 00:00:26,380
+Y esto es algo muy especial.
+
+9
+00:00:27,540 --> 00:00:29,400
+Cotizas en un cuarto del tiempo.
+
+10
+00:00:29,840 --> 00:00:31,020
+Nunca fue tan fácil.
+
+11
+00:00:31,060 --> 00:00:32,720
+Te mostramos cómo.
+
+12
+00:00:33,860 --> 00:00:37,160
+Empiezas con un clic, desde el mismo
+negocio.
+
+13
+00:00:37,280 --> 00:00:40,940
+Fíjate en el pipeline del negocio: Canal
+Digital Ecuador.
+
+14
+00:00:41,480 --> 00:00:46,040
+Las plantillas salen según ese pipeline,
+así que solo ves las de Ecuador.
+
+15
+00:00:46,360 --> 00:00:51,680
+La fecha de vencimiento ya viene puesta y
+la cambias si lo necesitas.
+
+16
+00:00:52,360 --> 00:00:57,480
+Del negocio a la cotización publicada, sin
+salir del registro.
+
+17
+00:00:57,540 --> 00:00:59,980
+Buscas por nombre, marca o código.
+
+18
+00:01:00,160 --> 00:01:02,280
+Con Ebara ves todo lo de esa marca.
+
+19
+00:01:02,400 --> 00:01:05,440
+Con un código exacto vas directo al
+producto,
+
+20
+00:01:05,580 --> 00:01:09,500
+aunque hoy no tenga disponible: te dice
+cuánto viene en tránsito.
+
+21
+00:01:09,640 --> 00:01:13,940
+Y si no recuerdas el nombre completo, usas
+un patrón como este.
+
+22
+00:01:14,780 --> 00:01:19,700
+Ves el stock por bodega al buscar el
+producto, sin consultar otro sistema.
+
+23
+00:01:20,280 --> 00:01:24,880
+Disponible, en qué bodega, en tránsito,
+reservado y de qué país es.
+
+24
+00:01:24,920 --> 00:01:29,440
+Los productos sin stock salen al final,
+para que lo disponible esté primero.
+
+25
+00:01:30,020 --> 00:01:32,300
+Esto es lo que hace especial a esta
+herramienta.
+
+26
+00:01:33,800 --> 00:01:36,780
+Los trucos de búsqueda los ves en el video
+2.
+
+27
+00:01:37,330 --> 00:01:41,920
+Pulsas Agregar, y ese producto se
+convierte en un elemento de pedido de la
+
+28
+00:01:41,960 --> 00:01:44,620
+cotización, en el acto.
+
+29
+00:01:45,040 --> 00:01:49,360
+¿Lo que vas a cotizar no está en el
+catálogo, por ejemplo una importación?
+
+30
+00:01:49,400 --> 00:01:54,380
+Usas Elemento personalizado: describes el
+producto o servicio,
+
+31
+00:01:54,620 --> 00:01:57,580
+pones precio y cantidad, y listo.
+
+32
+00:01:58,400 --> 00:02:02,720
+Haces clic en el código y editas todo el
+ítem en una sola ventana:
+
+33
+00:02:02,900 --> 00:02:07,900
+descripción, precio, descuento y cantidad,
+con el total al instante.
+
+34
+00:02:07,940 --> 00:02:10,360
+Con Guardar borrador no pierdes tu
+trabajo,
+
+35
+00:02:10,400 --> 00:02:13,660
+y abajo ves cómo quedará la tabla en el
+PDF.
+
+36
+00:02:15,020 --> 00:02:18,560
+Hasta el 25 % de descuento lo decides tú.
+
+37
+00:02:18,600 --> 00:02:25,300
+Si pasas del 25 %, ya es un descuento
+especial, y necesita aprobación.
+
+38
+00:02:26,460 --> 00:02:30,140
+La pantalla te dice quién lo aprueba:
+hasta el 30 %,
+
+39
+00:02:30,180 --> 00:02:36,440
+la Jefatura comercial; hasta el 35 %, la
+Subgerencia; y por encima de eso,
+
+40
+00:02:36,600 --> 00:02:41,020
+la Gerencia. Además, te pide el motivo y
+el soporte, ahí mismo.
+
+41
+00:02:41,240 --> 00:02:46,420
+Mientras se decide, el PDF muestra solo el
+25 %.
+
+42
+00:02:46,460 --> 00:02:52,340
+Si bajas el descuento al 20 %, el aviso
+desaparece y sigues normal.
+
+43
+00:02:52,480 --> 00:02:57,880
+Y con Descuento general, aplicas el mismo
+porcentaje a todos los ítems de una vez.
+
+44
+00:02:58,920 --> 00:03:04,300
+Antes de publicar, la pantalla te confirma
+que todo está en orden y te muestra los
+
+45
+00:03:04,340 --> 00:03:05,720
+totales con el IVA.
+
+46
+00:03:05,760 --> 00:03:08,020
+Ya no revisas línea por línea.
+
+47
+00:03:08,880 --> 00:03:10,240
+Publicas con un clic.
+
+48
+00:03:10,500 --> 00:03:15,820
+Se crea una página web con tu cotización,
+y copias el enlace para compartirlo.
+
+49
+00:03:15,980 --> 00:03:18,540
+Y el valor del negocio se actualiza solo.
+
+50
+00:03:18,740 --> 00:03:23,020
+Del negocio a la cotización publicada, sin
+salir del registro.
+
+51
+00:03:24,200 --> 00:03:26,980
+Abres el enlace, y así la ve tu cliente:
+
+52
+00:03:27,020 --> 00:03:30,760
+una página web con los datos de la
+empresa, los productos,
+
+53
+00:03:30,960 --> 00:03:33,800
+los descuentos y el total con IVA.
+
+54
+00:03:33,840 --> 00:03:38,340
+Al cerrar, se genera el PDF de la misma
+cotización.
+
+55
+00:03:38,600 --> 00:03:43,020
+Lo descargas con un clic, y ves la misma
+tabla de la vista previa.
+
+56
+00:03:44,040 --> 00:03:48,260
+¿Cambió algo? Editar cotización la retira
+y la vuelve a borrador,
+
+57
+00:03:48,300 --> 00:03:49,960
+con los mismos productos.
+
+58
+00:03:50,340 --> 00:03:52,260
+Corriges y publicas otra vez.
+
+59
+00:03:52,300 --> 00:03:54,500
+Sin empezar de cero.
+
+60
+00:03:54,960 --> 00:03:57,200
+Razones para cotizar así, sobran.
+
+61
+00:03:57,680 --> 00:04:02,280
+Uno: un proceso completo dentro de
+HubSpot, sin salir del negocio.
+
+62
+00:04:02,700 --> 00:04:08,440
+Dos: un buscador que encuentra el producto
+por nombre, marca, código o patrón.
+
+63
+00:04:08,520 --> 00:04:13,000
+Tres: el stock por bodega a la vista, sin
+consultar otro sistema.
+
+64
+00:04:14,300 --> 00:04:18,980
+Y por último: una pantalla que te guía en
+los descuentos y en lo que falta.
+
+65
+00:04:19,260 --> 00:04:20,590
+Todo en un solo lugar.

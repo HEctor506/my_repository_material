@@ -1,0 +1,12 @@
+# Binarios de ffmpeg: se descargan, no se versionan
+**/tools/ffmpeg.zip
+**/tools/ffmpeg_x/
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk

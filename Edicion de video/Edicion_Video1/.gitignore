@@ -1,0 +1,7 @@
+# De work/ solo se versiona el material fuente y la metadata de edicion.
+# El resto (master_mudo.mp4, QC jpgs, logs) se regenera con los scripts.
+work/*
+!work/main_norm.mp4
+!work/extra_norm.mp4
+!work/words.json
+!work/edl.json
